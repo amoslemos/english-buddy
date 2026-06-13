@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temporários / OS
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Arquivos de especificação do curso (não fazem parte do código)
+Especificações*.txt
+Especificações*.pdf
